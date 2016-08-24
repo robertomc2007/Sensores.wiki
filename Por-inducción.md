@@ -1,1 +1,0 @@
-https://1.bp.blogspot.com/-fkDeOobTMyA/V0MCEAhDxNI/AAAAAAAADEw/8IeAs8958TUgt7kKaAXFUHv2BwbYOGg7QCLcB/s1600/dinamo.gif
